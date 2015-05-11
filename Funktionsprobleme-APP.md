@@ -9,3 +9,6 @@ Ich habe die Version aus dem Branch "Design" genommen.
 
 Passiert das auch bei dir?
 Hast du eine Idee woran das liegt?
+
+---------------------------------------------------------------------------------------
+Das dürfte daran liegen, dass der Benutzername und/oder das Passwort falsch ist. Das ist ein Bug der noch nicht behoben ist.
