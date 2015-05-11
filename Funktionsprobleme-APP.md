@@ -12,3 +12,5 @@ Hast du eine Idee woran das liegt?
 
 ---------------------------------------------------------------------------------------
 Das dürfte daran liegen, dass der Benutzername und/oder das Passwort falsch ist. Das ist ein Bug der noch nicht behoben ist.
+---------------------------------------------------------------------------------------
+Ich konnte den aber noch nicht einmal eingeben. Direkt nach dem Klicken stürzt die APP ab.
